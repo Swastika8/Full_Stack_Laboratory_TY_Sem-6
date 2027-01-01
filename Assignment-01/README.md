@@ -104,6 +104,14 @@ curl.exe http://localhost:8081/hello
 Hello, Swastika!
 ```
 
+**Spring Boot application running in IntelliJ IDEA**
+
+![Spring Boot startup in IntelliJ IDEA on port 8081](screenshots/intellij-spring-boot.jpg)
+
+**Live browser response at /hello**
+
+![Actual browser response: Hello, Swastika!](screenshots/hello-endpoint.jpg)
+
 ### 6. XML-based Spring bean demonstration
 
 The assignment also demonstrates how to register and retrieve a bean using an XML configuration file.
@@ -122,6 +130,10 @@ Welcome, Swastika!
 Process finished with exit code 0
 ```
 
+**XML-based bean execution in IntelliJ IDEA**
+
+![MainxmlApplication console displaying Welcome, Swastika! and exit code 0](screenshots/intellij-xml-bean.jpg)
+
 ## Project structure
 
 ```text
@@ -129,6 +141,10 @@ Assignment-01/
 ├── README.md
 ├── pom.xml
 ├── .gitignore
+├── screenshots/
+│   ├── intellij-spring-boot.jpg
+│   ├── hello-endpoint.jpg
+│   └── intellij-xml-bean.jpg
 └── src/
     ├── main/
     │   ├── java/com/swastika/helloswastika/
